@@ -1,7 +1,5 @@
 # myProxy API
 
-# API
-
 myProxy has an API that can be used for 3rd party sites to manage your domain
 
 ## Calling the API
