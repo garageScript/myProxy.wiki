@@ -1,7 +1,29 @@
 # Introduction
 This page will contain issues that you may encounter.
 
-# Possible Spoofing detected
+## SSH issue
+
+### Permission denied (publickey)
+The commands mentioned in the steps must be typed into the terminal
+
+- **Step 1:** Print your ssh key: `cat ~/.ssh/id_rsa.pub`
+
+If you don't have the file, create it: `ssh-keygen`
+
+Hit enter for every prompt to use the system defaults.
+
+Then print your ssh key (step 1)
+
+- **Step2:**
+Go to your Admin page and click on **Manage SSH Keys**
+
+Copy and paste your ssh key within **SSH Key** input and click on create.
+
+Now you should have access.
+
+---
+
+### Possible Spoofing detected
 Occurs when you try to `ssh` 
 Sample error message:
 ```
@@ -33,5 +55,7 @@ Please make sure you have the correct access rights
 and the repository exists.
 ```
 
-## Solution
+#### Solution
 Remove `known_hosts` file. Path is specified in the error message.
+
+---
