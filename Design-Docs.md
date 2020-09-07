@@ -20,6 +20,6 @@ In summary, the steps are:
 3. The client shows the input fields to insert or edit the environment variables.
     * Display in the same page, modal, or in a new page?
 4. User presses the update button to send the new environment variables to the server.
-5. If the container is running, warns the user to confirm that the app will be restarted and asks it it's OK.
+5. If the container is running, warns the user to confirm that the app will be restarted and asks if it's OK.
 6. The server stops and removes the existing container.
 7. The server recreates the container with the new environment variables and starts the container.
