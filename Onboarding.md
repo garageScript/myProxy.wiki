@@ -20,4 +20,4 @@ If you have completed [c0d3.com](https://www.c0d3.com/) and are invited to the e
 * That's it, you are good to go.
 
 # Installing myProxy 
-* Head over to the installation notes on [https://github.com/garageScript/myproxy]
+* Head over to the installation notes on [My Proxy](https://github.com/garageScript/myproxy)
