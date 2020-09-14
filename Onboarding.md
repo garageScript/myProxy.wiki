@@ -17,7 +17,7 @@ If you have completed [c0d3.com](https://www.c0d3.com/) and are invited to the e
 * 25 GB is more than enough storage so there is no need to add block storage.
 * For server location, pick a location geographically closest to your current location.
 * Scroll down to ```Authentication``` and select ```SSH keys```.
-* Click on ```New SSH Key`` to add yours.
+* Click on ```New SSH Key``` to add yours.
 * To get your public ssh key, in the terminal type ```cat ~/.ssh/id_rsa.pub```.
 * Scroll down to ```Finalize and Create``` and choose a hostname.
 * When choosing a hostname, make sure it makes sense to other users, use the project name if you know what you are going to be working on, or simply your name. This was mine ```ex: cijin.dv
