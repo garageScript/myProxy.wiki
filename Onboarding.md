@@ -34,3 +34,7 @@ If you have completed [c0d3.com](https://www.c0d3.com/) and are invited to the e
 
 # Installing myProxy 
 * Head over to Installation notes on [myProxy](https://github.com/garageScript/myproxy) repository.
+
+# Recommended
+* Feel free to destroy the server you just created and re-do the whole process.
+* This will help you the current onboarding docs.
